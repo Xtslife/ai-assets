@@ -1,0 +1,18 @@
+﻿# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local state
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Temporary outputs
+_tmp-*/
+_tmp/
+output/
+reports/

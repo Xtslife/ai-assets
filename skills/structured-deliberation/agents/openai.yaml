@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Deliberation"
+  short_description: "Run evidence-based multi-perspective reviews"
+  default_prompt: "Use $structured-deliberation to analyze this complex question with independent perspectives, evidence checks, and an actionable conclusion."
